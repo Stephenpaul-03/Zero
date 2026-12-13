@@ -928,6 +928,49 @@
           "publicApp": "echo"
         }
       ]
+    },
+    {
+      "id": "software-the-bible",
+      "kind": "build",
+      "buildType": "software",
+      "slug": "the-bible",
+      "title": "The Bible",
+      "description": "An offline Bible reader and study app with support for bringing your own translation.",
+      "listed": true,
+      "order": 6,
+      "categoryId": "software-android-apps",
+      "category": "Android apps",
+      "status": "Documentation available",
+      "tags": [
+        "Android",
+        "React Native",
+        "Offline reading"
+      ],
+      "icon": "book-open",
+      "sourceUrl": "https://github.com/Stephenpaul-03/The-Bible",
+      "groups": [
+        {
+          "id": "software-the-bible-overview",
+          "title": "Overview",
+          "slug": "overview",
+          "order": 0,
+          "publicApp": "the-bible"
+        },
+        {
+          "id": "software-the-bible-documentation",
+          "title": "Documentation",
+          "slug": "documentation",
+          "order": 1,
+          "publicApp": "the-bible"
+        },
+        {
+          "id": "software-the-bible-legal-information",
+          "title": "Legal information",
+          "slug": "legal-information",
+          "order": 2,
+          "publicApp": "the-bible"
+        }
+      ]
     }
   ],
   "documents": [
@@ -5929,6 +5972,66 @@
       "title": "Setup and use",
       "file": "files/managed/build/software/android-apps/echo/documentation/02-setup-and-use.md",
       "order": 1
+    },
+    {
+      "id": "the-bible-about",
+      "collectionId": "software-the-bible",
+      "groupId": "software-the-bible-overview",
+      "slug": "overview/about",
+      "title": "About The Bible",
+      "file": "files/managed/build/software/android-apps/the-bible/overview/about.md",
+      "order": 0,
+      "publicPath": "/pages/the-bible/about"
+    },
+    {
+      "id": "the-bible-import-guide",
+      "collectionId": "software-the-bible",
+      "groupId": "software-the-bible-documentation",
+      "slug": "documentation/import-guide",
+      "title": "Bible import guide",
+      "file": "files/managed/build/software/android-apps/the-bible/documentation/import-guide.md",
+      "order": 0,
+      "publicPath": "/pages/the-bible/import-guide"
+    },
+    {
+      "id": "the-bible-support",
+      "collectionId": "software-the-bible",
+      "groupId": "software-the-bible-documentation",
+      "slug": "documentation/support",
+      "title": "Support and feedback",
+      "file": "files/managed/build/software/android-apps/the-bible/documentation/support.md",
+      "order": 1,
+      "publicPath": "/pages/the-bible/support"
+    },
+    {
+      "id": "the-bible-developer",
+      "collectionId": "software-the-bible",
+      "groupId": "software-the-bible-documentation",
+      "slug": "documentation/developer",
+      "title": "About the developer",
+      "file": "files/managed/build/software/android-apps/the-bible/documentation/developer.md",
+      "order": 2,
+      "publicPath": "/pages/the-bible/developer"
+    },
+    {
+      "id": "the-bible-privacy-policy",
+      "collectionId": "software-the-bible",
+      "groupId": "software-the-bible-legal-information",
+      "slug": "legal-information/privacy-policy",
+      "title": "Privacy Policy",
+      "file": "files/managed/build/software/android-apps/the-bible/legal-information/privacy-policy.md",
+      "order": 0,
+      "publicPath": "/pages/the-bible/privacy-policy"
+    },
+    {
+      "id": "the-bible-open-source-licenses",
+      "collectionId": "software-the-bible",
+      "groupId": "software-the-bible-legal-information",
+      "slug": "legal-information/open-source-licenses",
+      "title": "Open Source Licenses",
+      "file": "files/managed/build/software/android-apps/the-bible/legal-information/open-source-licenses.md",
+      "order": 1,
+      "publicPath": "/pages/the-bible/open-source-licenses"
     }
   ],
   "assets": [

@@ -2762,6 +2762,91 @@
                 "children": []
               }
             ]
+          },
+          {
+            "id": "software-the-bible",
+            "buildType": "software",
+            "title": "The Bible",
+            "slug": "the-bible",
+            "listed": true,
+            "order": 6,
+            "sections": [
+              {
+                "title": "Overview",
+                "publicApp": "the-bible",
+                "slug": "overview",
+                "order": 0,
+                "documents": [
+                  {
+                    "id": "the-bible-about",
+                    "title": "About The Bible",
+                    "publicPath": "/pages/the-bible/about",
+                    "slug": "overview/about",
+                    "file": "files/managed/build/software/android-apps/the-bible/overview/about.md",
+                    "order": 0
+                  }
+                ],
+                "children": []
+              },
+              {
+                "title": "Documentation",
+                "publicApp": "the-bible",
+                "slug": "documentation",
+                "order": 1,
+                "documents": [
+                  {
+                    "id": "the-bible-import-guide",
+                    "title": "Bible import guide",
+                    "publicPath": "/pages/the-bible/import-guide",
+                    "slug": "documentation/import-guide",
+                    "file": "files/managed/build/software/android-apps/the-bible/documentation/import-guide.md",
+                    "order": 0
+                  },
+                  {
+                    "id": "the-bible-support",
+                    "title": "Support and feedback",
+                    "publicPath": "/pages/the-bible/support",
+                    "slug": "documentation/support",
+                    "file": "files/managed/build/software/android-apps/the-bible/documentation/support.md",
+                    "order": 1
+                  },
+                  {
+                    "id": "the-bible-developer",
+                    "title": "About the developer",
+                    "publicPath": "/pages/the-bible/developer",
+                    "slug": "documentation/developer",
+                    "file": "files/managed/build/software/android-apps/the-bible/documentation/developer.md",
+                    "order": 2
+                  }
+                ],
+                "children": []
+              },
+              {
+                "title": "Legal information",
+                "publicApp": "the-bible",
+                "slug": "legal-information",
+                "order": 2,
+                "documents": [
+                  {
+                    "id": "the-bible-privacy-policy",
+                    "title": "Privacy Policy",
+                    "publicPath": "/pages/the-bible/privacy-policy",
+                    "slug": "legal-information/privacy-policy",
+                    "file": "files/managed/build/software/android-apps/the-bible/legal-information/privacy-policy.md",
+                    "order": 0
+                  },
+                  {
+                    "id": "the-bible-open-source-licenses",
+                    "title": "Open Source Licenses",
+                    "publicPath": "/pages/the-bible/open-source-licenses",
+                    "slug": "legal-information/open-source-licenses",
+                    "file": "files/managed/build/software/android-apps/the-bible/legal-information/open-source-licenses.md",
+                    "order": 1
+                  }
+                ],
+                "children": []
+              }
+            ]
           }
         ]
       },
