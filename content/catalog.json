@@ -6004,16 +6004,6 @@
       "publicPath": "/pages/the-bible/support"
     },
     {
-      "id": "the-bible-developer",
-      "collectionId": "software-the-bible",
-      "groupId": "software-the-bible-documentation",
-      "slug": "documentation/developer",
-      "title": "About the developer",
-      "file": "files/managed/build/software/android-apps/the-bible/documentation/developer.md",
-      "order": 2,
-      "publicPath": "/pages/the-bible/developer"
-    },
-    {
       "id": "the-bible-privacy-policy",
       "collectionId": "software-the-bible",
       "groupId": "software-the-bible-legal-information",

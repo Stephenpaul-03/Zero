@@ -2809,14 +2809,6 @@
                     "slug": "documentation/support",
                     "file": "files/managed/build/software/android-apps/the-bible/documentation/support.md",
                     "order": 1
-                  },
-                  {
-                    "id": "the-bible-developer",
-                    "title": "About the developer",
-                    "publicPath": "/pages/the-bible/developer",
-                    "slug": "documentation/developer",
-                    "file": "files/managed/build/software/android-apps/the-bible/documentation/developer.md",
-                    "order": 2
                   }
                 ],
                 "children": []

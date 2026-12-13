@@ -1,6 +1,6 @@
 # About The Bible
 
-The Bible is an offline reader and study app by [Stephen Paul](/pages/the-bible/developer/). Start with the included World English Bible or bring your own translation by importing a supported scripture file. The app has no account requirement.
+The Bible is an offline reader and study app by Stephen Paul. Start with the included World English Bible or bring your own translation by importing a supported scripture file. The app has no account requirement.
 
 ## Reading and study
 
