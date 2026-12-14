@@ -971,6 +971,49 @@
           "publicApp": "the-bible"
         }
       ]
+    },
+    {
+      "id": "software-pocket-metro",
+      "kind": "build",
+      "buildType": "software",
+      "slug": "pocket-metro",
+      "title": "Pocket Metro",
+      "description": "An on-device bundle testing tool for Android debug builds.",
+      "listed": true,
+      "order": 7,
+      "categoryId": "software-android-apps",
+      "category": "Android apps",
+      "status": "Documentation available",
+      "tags": [
+        "Android",
+        "Expo",
+        "Developer tools"
+      ],
+      "icon": "box",
+      "sourceUrl": "https://github.com/Stephenpaul-03/Pocket-Metro",
+      "groups": [
+        {
+          "id": "software-pocket-metro-overview",
+          "title": "Overview",
+          "slug": "overview",
+          "order": 0,
+          "publicApp": "pocket-metro"
+        },
+        {
+          "id": "software-pocket-metro-documentation",
+          "title": "Documentation",
+          "slug": "documentation",
+          "order": 1,
+          "publicApp": "pocket-metro"
+        },
+        {
+          "id": "software-pocket-metro-legal-information",
+          "title": "Legal information",
+          "slug": "legal-information",
+          "order": 2,
+          "publicApp": "pocket-metro"
+        }
+      ]
     }
   ],
   "documents": [
@@ -6022,6 +6065,56 @@
       "file": "files/managed/build/software/android-apps/the-bible/legal-information/open-source-licenses.md",
       "order": 1,
       "publicPath": "/pages/the-bible/open-source-licenses"
+    },
+    {
+      "id": "pocket-metro-about",
+      "collectionId": "software-pocket-metro",
+      "groupId": "software-pocket-metro-overview",
+      "slug": "overview/about",
+      "title": "About Pocket Metro",
+      "file": "files/managed/build/software/android-apps/pocket-metro/overview/about.md",
+      "order": 0,
+      "publicPath": "/pages/pocket-metro/about"
+    },
+    {
+      "id": "pocket-metro-setup-guide",
+      "collectionId": "software-pocket-metro",
+      "groupId": "software-pocket-metro-documentation",
+      "slug": "documentation/setup-guide",
+      "title": "Pocket Metro setup guide",
+      "file": "files/managed/build/software/android-apps/pocket-metro/documentation/setup-guide.md",
+      "order": 0,
+      "publicPath": "/pages/pocket-metro/setup-guide"
+    },
+    {
+      "id": "pocket-metro-support",
+      "collectionId": "software-pocket-metro",
+      "groupId": "software-pocket-metro-documentation",
+      "slug": "documentation/support",
+      "title": "Support and feedback",
+      "file": "files/managed/build/software/android-apps/pocket-metro/documentation/support.md",
+      "order": 1,
+      "publicPath": "/pages/pocket-metro/support"
+    },
+    {
+      "id": "pocket-metro-privacy-policy",
+      "collectionId": "software-pocket-metro",
+      "groupId": "software-pocket-metro-legal-information",
+      "slug": "legal-information/privacy-policy",
+      "title": "Privacy Policy",
+      "file": "files/managed/build/software/android-apps/pocket-metro/legal-information/privacy-policy.md",
+      "order": 0,
+      "publicPath": "/pages/pocket-metro/privacy-policy"
+    },
+    {
+      "id": "pocket-metro-open-source-licenses",
+      "collectionId": "software-pocket-metro",
+      "groupId": "software-pocket-metro-legal-information",
+      "slug": "legal-information/open-source-licenses",
+      "title": "Open Source Licenses",
+      "file": "files/managed/build/software/android-apps/pocket-metro/legal-information/open-source-licenses.md",
+      "order": 1,
+      "publicPath": "/pages/pocket-metro/open-source-licenses"
     }
   ],
   "assets": [

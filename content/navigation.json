@@ -2839,6 +2839,83 @@
                 "children": []
               }
             ]
+          },
+          {
+            "id": "software-pocket-metro",
+            "buildType": "software",
+            "title": "Pocket Metro",
+            "slug": "pocket-metro",
+            "listed": true,
+            "order": 7,
+            "sections": [
+              {
+                "title": "Overview",
+                "publicApp": "pocket-metro",
+                "slug": "overview",
+                "order": 0,
+                "documents": [
+                  {
+                    "id": "pocket-metro-about",
+                    "title": "About Pocket Metro",
+                    "publicPath": "/pages/pocket-metro/about",
+                    "slug": "overview/about",
+                    "file": "files/managed/build/software/android-apps/pocket-metro/overview/about.md",
+                    "order": 0
+                  }
+                ],
+                "children": []
+              },
+              {
+                "title": "Documentation",
+                "publicApp": "pocket-metro",
+                "slug": "documentation",
+                "order": 1,
+                "documents": [
+                  {
+                    "id": "pocket-metro-setup-guide",
+                    "title": "Pocket Metro setup guide",
+                    "publicPath": "/pages/pocket-metro/setup-guide",
+                    "slug": "documentation/setup-guide",
+                    "file": "files/managed/build/software/android-apps/pocket-metro/documentation/setup-guide.md",
+                    "order": 0
+                  },
+                  {
+                    "id": "pocket-metro-support",
+                    "title": "Support and feedback",
+                    "publicPath": "/pages/pocket-metro/support",
+                    "slug": "documentation/support",
+                    "file": "files/managed/build/software/android-apps/pocket-metro/documentation/support.md",
+                    "order": 1
+                  }
+                ],
+                "children": []
+              },
+              {
+                "title": "Legal information",
+                "publicApp": "pocket-metro",
+                "slug": "legal-information",
+                "order": 2,
+                "documents": [
+                  {
+                    "id": "pocket-metro-privacy-policy",
+                    "title": "Privacy Policy",
+                    "publicPath": "/pages/pocket-metro/privacy-policy",
+                    "slug": "legal-information/privacy-policy",
+                    "file": "files/managed/build/software/android-apps/pocket-metro/legal-information/privacy-policy.md",
+                    "order": 0
+                  },
+                  {
+                    "id": "pocket-metro-open-source-licenses",
+                    "title": "Open Source Licenses",
+                    "publicPath": "/pages/pocket-metro/open-source-licenses",
+                    "slug": "legal-information/open-source-licenses",
+                    "file": "files/managed/build/software/android-apps/pocket-metro/legal-information/open-source-licenses.md",
+                    "order": 1
+                  }
+                ],
+                "children": []
+              }
+            ]
           }
         ]
       },
