@@ -39,7 +39,7 @@ export function TopNavbar({
     <header className="sticky top-0 z-50 h-16 border-b border-zinc-200 bg-white/80 backdrop-blur-2xl dark:border-white/[0.08] dark:bg-[#07080b]/78">
       <div className="flex h-full items-center justify-between px-4 md:px-5">
         <div className="flex items-center gap-3">
-          <BackLink/>
+          <BackLink atRoot={false}/>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <button className="section-selector flex items-center gap-3 text-left focus:outline-none cursor-pointer">

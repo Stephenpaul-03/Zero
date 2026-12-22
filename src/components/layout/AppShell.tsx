@@ -18,7 +18,7 @@ import { Sidebar } from "@/components/layout/Sidebar"
 import { TopNavbar } from "@/components/layout/TopNavbar"
 import { OutlineSidebar } from "@/components/layout/OutlineSidebar"
 import type { NavigationPageData, SidebarCategoryData, SidebarItemData } from "@/types/navigation"
-import { catalog, navigationFor, parseReaderUrl, readerKind, readerRoot, readerPath } from "@/content-adapter"
+import { catalog, navigationFor, parseReaderUrl, readerKind, readerRoot, readerPath, relativeRoute } from "@/content-adapter"
 
 import { NOTES_PROGRESS_KEY, readReadingProgress, saveReadingProgress, type ReadingProgress } from "@/lib/reading-progress"
 
@@ -68,7 +68,7 @@ export function AppShell() {
   })
   const [activePath, setActivePath] = useState(initialActivePath)
   const [pendingSlug, setPendingSlug] = useState<string | null>(() => {
-    return initialUrl && "pagePath" in initialUrl ? initialUrl.pagePath : null
+    return initialUrl && "pagePath" in initialUrl ? initialUrl.pagePath || "home" : null
   })
   const [isNotFound, setIsNotFound] = useState(() => Boolean(initialUrl && "isNotFound" in initialUrl))
   const [isGlobalHome, setIsGlobalHome] = useState(() => initialUrl === null)
@@ -196,7 +196,7 @@ export function AppShell() {
         const sub = SUBJECTS.find((s) => s.id === urlInfo.subjectId)
         if (sub) {
           setActiveSubject(sub)
-          setPendingSlug(urlInfo.pagePath)
+          setPendingSlug(urlInfo.pagePath || "home")
           setIsNotFound(false)
           setIsGlobalHome(false)
         }
@@ -217,6 +217,7 @@ export function AppShell() {
 
   // Sync URL pushState when subject or path changes
   useEffect(() => {
+    if (isNotFound || pendingSlug !== null || isGlobalHome) return
     let slug = "home"
     const currentItem = navData.sidebarItems.find((item) => item.path === activePath)
     if (currentItem && currentItem.slug) {
@@ -224,15 +225,14 @@ export function AppShell() {
     }
 
     const expectedPathname = readerPath(activeSubject, slug)
-    if (isNotFound || pendingSlug || (window.location.pathname === siteRoot && isGlobalHome)) return
-    if (window.location.pathname !== expectedPathname) {
+    if (relativeRoute() !== relativeRoute(expectedPathname)) {
       window.history.pushState(
         { subjectId: activeSubject.id, pagePath: slug },
         "",
         expectedPathname
       )
     }
-  }, [activeSubject, activePath, navData, isNotFound, pendingSlug, isGlobalHome, siteRoot])
+  }, [activeSubject, activePath, navData, isNotFound, pendingSlug, isGlobalHome])
 
   useEffect(() => {
     const parsed = navigationFor(activeSubject.collectionId)
@@ -471,19 +471,21 @@ export function AppShell() {
             continueReadingPath={continueReadingPath}
           />
           <main data-content-scroll className="touch-scroll-y mobile-bottom-space min-h-0 min-w-0 flex-1 overflow-y-auto bg-zinc-50 [scrollbar-color:rgb(161_161_170)_transparent] [scrollbar-width:thin] dark:bg-[#050608] dark:[scrollbar-color:rgb(63_63_70)_transparent]">
-            {isNavigationReady ? (
+            {isNavigationReady && pendingSlug === null ? (
               <>
                 <PropertyRenderer
+                  key={`${activeSubject.id}:${currentPage.path}:${currentPage.resolvedUrl}`}
                   onActiveSectionChange={setActiveSectionTitle}
                   activeSubject={activeSubject}
                   currentPage={currentPage}
                   parentLabel={parentLabel}
                   fallback={<NotFoundPage />}
                   onHeadingsLoaded={setHeadings}
-                />
-                {lessonIndex >= 0 && (
-                  <LessonNavigation previous={previousLesson} next={nextLesson} onSelect={handleSelectPath} />
-                )}
+                >
+                  {lessonIndex >= 0 && (
+                    <LessonNavigation previous={previousLesson} next={nextLesson} onSelect={handleSelectPath} />
+                  )}
+                </PropertyRenderer>
               </>
             ) : (
               <div className="flex h-64 items-center justify-center text-sm text-zinc-500">Loading content…</div>
