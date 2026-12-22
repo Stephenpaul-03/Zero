@@ -41,7 +41,7 @@ export function GlobalHomePage({ onSelectWorkspace, continueReading, onContinueR
   return (
     <div className="touch-scroll-y h-screen overflow-y-auto bg-zinc-50 text-zinc-950 antialiased dark:bg-[#050608] dark:text-zinc-100">
       <header className="flex h-16 items-center justify-between border-b border-zinc-200 bg-white/80 px-5 backdrop-blur-2xl dark:border-white/[0.08] dark:bg-[#07080b]/78 md:px-8">
-        <div className="section-header-left"><BackLink/><span className="section-header-divider"/><SectionIcon className="section-icon" size={20}/><p className="section-header-title">{section.title}</p></div><ModeToggle/>
+        <div className="section-header-left"><BackLink atRoot/><span className="section-header-divider"/><SectionIcon className="section-icon" size={20}/><p className="section-header-title">{section.title}</p></div><ModeToggle/>
       </header>
 
       <main className="mobile-bottom-space home-reveal mx-auto w-full max-w-6xl px-5 py-16 md:px-8 md:py-24">
