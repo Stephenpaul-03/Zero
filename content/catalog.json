@@ -768,7 +768,7 @@
       ],
       "icon": "sparkles",
       "sourceUrl": "https://github.com/Stephenpaul-03/Template-Portfolio-Doodles",
-      "categoryId": "software-templates",
+      "categoryId": "software-templated",
       "groups": [
         {
           "id": "software-portfolio-doodles-overview",
@@ -783,7 +783,7 @@
           "order": 1
         }
       ],
-      "category": "Templates",
+      "category": "Templated",
       "websiteUrl": "https://stephenpaul-03.github.io/Template-Portfolio-Doodles/"
     },
     {
@@ -803,7 +803,7 @@
       ],
       "icon": "filetext",
       "sourceUrl": "https://github.com/Stephenpaul-03/Template-Portfolio-Monograph",
-      "categoryId": "software-templates",
+      "categoryId": "software-templated",
       "groups": [
         {
           "id": "software-portfolio-monograph-overview",
@@ -818,7 +818,7 @@
           "order": 1
         }
       ],
-      "category": "Templates",
+      "category": "Templated",
       "websiteUrl": "https://stephenpaul-03.github.io/Template-Portfolio-Monograph/"
     },
     {
@@ -1012,6 +1012,42 @@
           "slug": "legal-information",
           "order": 2,
           "publicApp": "pocket-metro"
+        }
+      ]
+    },
+    {
+      "id": "software-template-atlas",
+      "kind": "build",
+      "buildType": "software",
+      "slug": "template-atlas",
+      "title": "Template Atlas",
+      "description": "Choose a portfolio design, edit it in your browser, and download a website ready to publish.",
+      "listed": true,
+      "order": 10,
+      "categoryId": "software-web-apps",
+      "category": "Web apps",
+      "status": "Website available",
+      "tags": [
+        "React",
+        "Portfolio",
+        "Web app"
+      ],
+      "icon": "compass",
+      "sourceUrl": "https://github.com/Stephenpaul-03/Template-Atlas",
+      "websiteUrl": "https://stephenpaul-03.github.io/Template-Atlas/",
+      "groups": [
+        {
+          "id": "software-template-atlas-overview",
+          "title": "Overview",
+          "slug": "overview",
+          "order": 0
+        },
+        {
+          "id": "software-template-atlas-legal-information",
+          "title": "Legal information",
+          "slug": "legal-information",
+          "order": 1,
+          "publicApp": "template-atlas"
         }
       ]
     }
@@ -6115,6 +6151,45 @@
       "file": "files/managed/build/software/android-apps/pocket-metro/legal-information/open-source-licenses.md",
       "order": 1,
       "publicPath": "/pages/pocket-metro/open-source-licenses"
+    },
+    {
+      "id": "template-atlas-about",
+      "collectionId": "software-template-atlas",
+      "groupId": "software-template-atlas-overview",
+      "slug": "overview/about",
+      "title": "About Template Atlas",
+      "file": "files/managed/build/software/web-apps/template-atlas/overview/about.md",
+      "order": 0
+    },
+    {
+      "id": "template-atlas-privacy-policy",
+      "collectionId": "software-template-atlas",
+      "groupId": "software-template-atlas-legal-information",
+      "slug": "legal-information/privacy-policy",
+      "title": "Privacy Policy",
+      "file": "files/managed/build/software/web-apps/template-atlas/legal-information/privacy-policy.md",
+      "order": 0,
+      "publicPath": "/pages/template-atlas/privacy-policy"
+    },
+    {
+      "id": "template-atlas-terms-and-conditions",
+      "collectionId": "software-template-atlas",
+      "groupId": "software-template-atlas-legal-information",
+      "slug": "legal-information/terms-and-conditions",
+      "title": "Terms and Conditions",
+      "file": "files/managed/build/software/web-apps/template-atlas/legal-information/terms-and-conditions.md",
+      "order": 1,
+      "publicPath": "/pages/template-atlas/terms-and-conditions"
+    },
+    {
+      "id": "template-atlas-data-handling",
+      "collectionId": "software-template-atlas",
+      "groupId": "software-template-atlas-legal-information",
+      "slug": "legal-information/data-handling",
+      "title": "Data Handling",
+      "file": "files/managed/build/software/web-apps/template-atlas/legal-information/data-handling.md",
+      "order": 2,
+      "publicPath": "/pages/template-atlas/data-handling"
     }
   ],
   "assets": [
@@ -6625,6 +6700,13 @@
       "kind": "build",
       "title": "Android apps",
       "order": 0,
+      "buildType": "software"
+    },
+    {
+      "id": "software-templated",
+      "kind": "build",
+      "title": "Templated",
+      "order": 6,
       "buildType": "software"
     }
   ],

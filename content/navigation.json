@@ -3018,6 +3018,64 @@
                 "children": []
               }
             ]
+          },
+          {
+            "id": "software-template-atlas",
+            "buildType": "software",
+            "title": "Template Atlas",
+            "slug": "template-atlas",
+            "listed": true,
+            "order": 10,
+            "sections": [
+              {
+                "title": "Overview",
+                "slug": "overview",
+                "order": 0,
+                "documents": [
+                  {
+                    "id": "template-atlas-about",
+                    "title": "About Template Atlas",
+                    "slug": "overview/about",
+                    "file": "files/managed/build/software/web-apps/template-atlas/overview/about.md",
+                    "order": 0
+                  }
+                ],
+                "children": []
+              },
+              {
+                "title": "Legal information",
+                "publicApp": "template-atlas",
+                "slug": "legal-information",
+                "order": 1,
+                "documents": [
+                  {
+                    "id": "template-atlas-privacy-policy",
+                    "title": "Privacy Policy",
+                    "publicPath": "/pages/template-atlas/privacy-policy",
+                    "slug": "legal-information/privacy-policy",
+                    "file": "files/managed/build/software/web-apps/template-atlas/legal-information/privacy-policy.md",
+                    "order": 0
+                  },
+                  {
+                    "id": "template-atlas-terms-and-conditions",
+                    "title": "Terms and Conditions",
+                    "publicPath": "/pages/template-atlas/terms-and-conditions",
+                    "slug": "legal-information/terms-and-conditions",
+                    "file": "files/managed/build/software/web-apps/template-atlas/legal-information/terms-and-conditions.md",
+                    "order": 1
+                  },
+                  {
+                    "id": "template-atlas-data-handling",
+                    "title": "Data Handling",
+                    "publicPath": "/pages/template-atlas/data-handling",
+                    "slug": "legal-information/data-handling",
+                    "file": "files/managed/build/software/web-apps/template-atlas/legal-information/data-handling.md",
+                    "order": 2
+                  }
+                ],
+                "children": []
+              }
+            ]
           }
         ]
       },
@@ -3285,7 +3343,15 @@
                 "children": []
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "software-templated",
+        "title": "Templated",
+        "buildType": "software",
+        "order": 6,
+        "menus": [
           {
             "id": "software-portfolio-doodles",
             "buildType": "software",
