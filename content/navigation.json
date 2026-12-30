@@ -2741,6 +2741,7 @@
               },
               {
                 "title": "Documentation",
+                "publicApp": "tally",
                 "slug": "documentation",
                 "order": 1,
                 "documents": [
@@ -2757,6 +2758,55 @@
                     "slug": "documentation/local-development",
                     "file": "files/managed/build/software/android-apps/tally/documentation/02-local-development.md",
                     "order": 1
+                  },
+                  {
+                    "id": "7a225c53-464b-5fd5-8485-cc2611f7582b",
+                    "title": "Support",
+                    "publicPath": "/pages/tally/support",
+                    "slug": "documentation/support",
+                    "file": "files/managed/build/software/android-apps/tally/documentation/support.md",
+                    "order": 2
+                  }
+                ],
+                "children": []
+              },
+              {
+                "title": "Legal information",
+                "publicApp": "tally",
+                "slug": "legal-information",
+                "order": 2,
+                "documents": [
+                  {
+                    "id": "e9255544-5c2b-5744-8844-f2d4f5f079f5",
+                    "title": "Privacy Policy",
+                    "publicPath": "/pages/tally/privacy-policy",
+                    "slug": "legal-information/privacy-policy",
+                    "file": "files/managed/build/software/android-apps/tally/legal-information/privacy-policy.md",
+                    "order": 0
+                  },
+                  {
+                    "id": "1026bb60-aa44-5e60-8497-ac0034f3cb7b",
+                    "title": "Terms and Conditions",
+                    "publicPath": "/pages/tally/terms-and-conditions",
+                    "slug": "legal-information/terms-and-conditions",
+                    "file": "files/managed/build/software/android-apps/tally/legal-information/terms-and-conditions.md",
+                    "order": 1
+                  },
+                  {
+                    "id": "b0ae51d4-721d-5eff-85a4-37cd0cbcdb68",
+                    "title": "Data Handling",
+                    "publicPath": "/pages/tally/data-handling",
+                    "slug": "legal-information/data-handling",
+                    "file": "files/managed/build/software/android-apps/tally/legal-information/data-handling.md",
+                    "order": 2
+                  },
+                  {
+                    "id": "be621918-c719-57c9-9877-3499c1871ca7",
+                    "title": "Open Source Licenses",
+                    "publicPath": "/pages/tally/open-source-licenses",
+                    "slug": "legal-information/open-source-licenses",
+                    "file": "files/managed/build/software/android-apps/tally/legal-information/open-source-licenses.md",
+                    "order": 3
                   }
                 ],
                 "children": []
